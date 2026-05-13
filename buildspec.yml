@@ -1,0 +1,11 @@
+version: 0.2
+
+phases:
+  install:
+    runtime-versions:
+      python: 3.10
+
+  build:
+    commands:
+      - echo "Running Student Management System"
+      - python app.py
