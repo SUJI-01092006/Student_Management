@@ -7,5 +7,5 @@ phases:
 
   build:
     commands:
-      - echo "Running Student Management System"
+      - echo "Running Student Management System v2"
       - python app.py
